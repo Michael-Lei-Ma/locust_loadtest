@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+.venv
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs & Database
+*.log
+*.db
+*.sqlite
+*.csv
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.local.py
+config_secret.py
